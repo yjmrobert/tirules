@@ -1007,6 +1007,14 @@
 
 <h2><a href="https://twilight-imperium.fandom.com/wiki/Action_Cards#Thunder's_Edge:~:text=Overrule">Overrule</a></h2>
     <ol class="note">
+    <li><i>Overrule</i> resolves only the primary ability of the chosen strategy card. That strategy card is not exhausted, other players cannot resolve its secondary ability, and the player who has it must still perform its strategic action.<sup>2</sup>
+        <ul>
+        <li><b>Explicit</b>: <sup>2</sup> RulesPal, &ldquo;Does Overrule exhaust the strategy card or let others follow?&rdquo; (graded Best reading, unconfirmed; one experienced player&rsquo;s reading, no official ruling): &ldquo;No &mdash; it resolves only the primary; the card isn&rsquo;t exhausted, no one does the secondary, and its owner still has to take that strategic action. You can target your own ready card.&rdquo;</li>
+        </ul></li>
+    <li>A player may choose their own readied strategy card with <i>Overrule</i>.<sup>2</sup>
+        <ul>
+        <li><b>Explicit</b>: <sup>2</sup> RulesPal, &ldquo;Does Overrule exhaust the strategy card or let others follow?&rdquo; (graded Best reading, unconfirmed; one experienced player&rsquo;s reading, no official ruling): &ldquo;No &mdash; it resolves only the primary; the card isn&rsquo;t exhausted, no one does the secondary, and its owner still has to take that strategic action. You can target your own ready card.&rdquo;</li>
+        </ul></li>
     </ol>
 
 <h2><a href="https://twilight-imperium.fandom.com/wiki/Action_Cards#Twilight_Imperium_Fourth_Edition:~:text=Parley">Parley</a></h2>
