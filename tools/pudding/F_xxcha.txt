@@ -81,7 +81,7 @@ E2 RulesPal, "What does the Xxcha commander allow, and does it beat Political Se
 E2 RulesPal, "What does the Xxcha commander allow, and does it beat Political Secret or a rider?": "Xxcha can vote despite a rider or Political Secret."
 @33
 E2 RulesPal, "What does the Xxcha commander allow, and does it beat Political Secret or a rider?": "Xxcha can vote despite a rider or Political Secret."
-I14 Codex II, Xxcha alliance: "Each planet you exhaust to cast votes provides 1 additional vote."
+I14 Codex II, Xxcha Alliance: "Game effects cannot prevent you from voting on an agenda." Political Secret is a game effect that would prevent the Xxcha player from voting.
 @34
 E2 RulesPal, "What does the Xxcha commander allow, and does it beat Political Secret or a rider?": "Through the Xxcha alliance even the Nekro can vote."
 I14 Codex II, Xxcha Alliance: "Game effects cannot prevent you from voting on an agenda." Xxcha Alliance card text.
