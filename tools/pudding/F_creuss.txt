@@ -148,3 +148,5 @@ N No source found.
 N No source found. Twilight Imperium Wiki FAQ (not a numbered source), Ghosts of Creuss: "Yes, Sarween Tools applies anytime the PRODUCTION keyword is present. Because the breakthrough grants PRODUCTION 1, Sarween applies."
 @65
 N No source found. Twilight Imperium Wiki FAQ (not a numbered source), Ghosts of Creuss: "When you produce in a system with an effect or with a unit in space, it can go in space or on any planet you control in that system."
+@66
+N No source found. The discount is a separate sentence of Particle Synthesis, not part of the wormholes' PRODUCTION. Owner ruling (GitHub issue 11).

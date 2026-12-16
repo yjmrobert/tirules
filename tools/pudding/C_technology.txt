@@ -225,3 +225,7 @@ E2 RulesPal, "What can Integrated Economy produce?": "It isn't a Production abil
 I1 LRR FAQ: "When producing a unit with an ability other than 'Production,' does the price reduction from the 'Sarween Tools' technology apply? A: No, 'Sarween Tools' is only used with the 'Production' ability."
 @97
 N No source found. Matches the Navarch Feng note on F_nomad ("The flagship still has a cost of 8."), also unsourced.
+@98
+N No source found. Particle Synthesis reduces "the combined cost of units you produce in systems that contain wormholes"; Integrated Economy limits the "combined cost" to the planet's resource value. Owner ruling (GitHub issue 11).
+@99
+N No source found. Mallice has 0 resources; the active wormhole nexus contains an alpha, beta and gamma wormhole (LRR, Wormhole Nexus). Owner ruling (GitHub issue 11).

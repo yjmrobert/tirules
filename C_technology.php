@@ -218,7 +218,9 @@
     <li>A player explores a newly controlled planet before resolving <i>Integrated Economy</i>, so any attachment gained from that exploration affects the planet&rsquo;s resource value.<sup>2</sup></li>
     <li>A player may produce ships with <i>Integrated Economy</i>, unless another player has ships in the space area of that planet&rsquo;s system.<sup>2,5</sup></li>
     <li>No unit is using its <sc>Production</sc> ability. The <i>Sarween Tools</i> technology and similar effects will not apply.<sup>1,2</sup></li>
-    <li>Effects that let a player produce a unit for less than its cost, such as the <a href="/F_nomad">Nomad</a> player&rsquo;s commander, <a href="https://twilight-imperium.fandom.com/wiki/The_Nomad#Leaders:~:text=Navarch%20Feng">Navarch Feng</a>, do not change that unit&rsquo;s cost.<sup>*</sup></li>
+    <li>Effects that only let a player skip paying for a unit, such as the <a href="/F_nomad">Nomad</a> player&rsquo;s commander, <a href="https://twilight-imperium.fandom.com/wiki/The_Nomad#Leaders:~:text=Navarch%20Feng">Navarch Feng</a>, do not change that unit&rsquo;s cost.<sup>*</sup></li>
+    <li>Effects that reduce the combined cost of the produced units, such as the <a href="/F_creuss">Creuss</a> player&rsquo;s breakthrough, <i>Particle Synthesis</i>, do apply.<sup>*</sup></li>
+    <ol><li>If the Creuss player gains control of Mallice while the wormhole nexus is active, they may produce units with a combined cost of up to 3, as the system contains 3 wormholes.<sup>*</sup></li></ol>
     </ol>
 </article>
 <?php include "suffix.php"?>

@@ -540,10 +540,18 @@
         <li><b>Explicit</b>: <sup>2</sup> RulesPal, &ldquo;What can Integrated Economy produce?&rdquo;: &ldquo;It isn&rsquo;t a Production ability, so Sarween Tools &hellip; don&rsquo;t apply.&rdquo;</li>
         <li><b>Implicit</b>: <sup>1</sup> LRR FAQ: &ldquo;When producing a unit with an ability other than &lsquo;Production,&rsquo; does the price reduction from the &lsquo;Sarween Tools&rsquo; technology apply? A: No, &lsquo;Sarween Tools&rsquo; is only used with the &lsquo;Production&rsquo; ability.&rdquo;</li>
         </ul></li>
-    <li>Effects that let a player produce a unit for less than its cost, such as the <a href="/F_nomad">Nomad</a> player&rsquo;s commander, <a href="https://twilight-imperium.fandom.com/wiki/The_Nomad#Leaders:~:text=Navarch%20Feng">Navarch Feng</a>, do not change that unit&rsquo;s cost.<sup>*</sup>
+    <li>Effects that only let a player skip paying for a unit, such as the <a href="/F_nomad">Nomad</a> player&rsquo;s commander, <a href="https://twilight-imperium.fandom.com/wiki/The_Nomad#Leaders:~:text=Navarch%20Feng">Navarch Feng</a>, do not change that unit&rsquo;s cost.<sup>*</sup>
         <ul>
         <li><b>Unverified</b>: No source found. Matches the Navarch Feng note on F_nomad (&ldquo;The flagship still has a cost of 8.&rdquo;), also unsourced.</li>
         </ul></li>
+    <li>Effects that reduce the combined cost of the produced units, such as the <a href="/F_creuss">Creuss</a> player&rsquo;s breakthrough, <i>Particle Synthesis</i>, do apply.<sup>*</sup>
+        <ul>
+        <li><b>Unverified</b>: No source found. Particle Synthesis reduces &ldquo;the combined cost of units you produce in systems that contain wormholes&rdquo;; Integrated Economy limits the &ldquo;combined cost&rdquo; to the planet&rsquo;s resource value. Owner ruling (GitHub issue 11).</li>
+        </ul></li>
+    <ol><li>If the Creuss player gains control of Mallice while the wormhole nexus is active, they may produce units with a combined cost of up to 3, as the system contains 3 wormholes.<sup>*</sup>
+        <ul>
+        <li><b>Unverified</b>: No source found. Mallice has 0 resources; the active wormhole nexus contains an alpha, beta and gamma wormhole (LRR, Wormhole Nexus). Owner ruling (GitHub issue 11).</li>
+        </ul></li></ol>
     </ol>
 </article>
 <?php include __DIR__ . "/../suffix.php"?>
