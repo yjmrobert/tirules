@@ -51,6 +51,7 @@
         <li>Text abilities that rely on unit abilities, such as the space dock II text ability that defines &ldquo;X&rdquo; in that unit&rsquo;s <sc>Production X</sc> ability, will have no effect.<sup>*</sup></li>
         <li>If a unit loses its <sc>Deploy</sc> ability, then the text that describes how that unit&rsquo;s <sc>Deploy</sc> ability is used will have no effect.<sup>*</sup></li>
     </ol>
+    <li>The <i>Quietus</i> does not stop a ship from using <sc>Sustain Damage</sc> through the <i>Metali Void Shielding</i> relic. The relic does not grant the <sc>Sustain Damage</sc> ability; it lets a ship use that ability as if it had it. This includes a ship that lost its <sc>Sustain Damage</sc> ability to the <i>Quietus</i>.<sup>*</sup></li>
     </ol>
 
 <h2><a href="https://twilight-imperium.fandom.com/wiki/The_Crimson_Rebellion#Leaders:~:text=Ahk%20Ravin">Ahk Ravin</a> <sub>(Agent)</sub></h2>

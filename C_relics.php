@@ -83,6 +83,7 @@
     <li>A player may play the <i>Reflective Shielding</i> action card after it uses the <sc>Sustain Damage</sc> ability via <i>Metali Void Shielding</i>.<sup>*</sup></li>
     <li>If a player owns <i>Metali Void Shielding</i>, and their opponent plays the <i>Waylay</i> action card, they may use <i>Metali Void Shielding</i> for both the <sc>Anti&ndash;Fighter Barrage</sc> and combat rolls in that round of space combat.<sup>*</sup></li>
     <li><i>Metali Void Shielding</i> has no effect when the <a href="/F_argent">Argent</a> player resolves their <a href="https://twilight-imperium.fandom.com/wiki/The_Argent_Flight#Faction_Abilities:~:text=Raid%20Formation"><sc>Raid Formation</sc></a> faction ability.<sup>*</sup></li>
+    <li>The <a href="/F_rebellion">Rebellion</a> player&rsquo;s flagship, the <a href="https://twilight-imperium.fandom.com/wiki/The_Crimson_Rebellion#Flagship:~:text=Quietus"><i>Quietus</i></a>, does not stop a ship from using <sc>Sustain Damage</sc> via <i>Metali Void Shielding</i>, even if the <i>Quietus</i> removed that ship&rsquo;s <sc>Sustain Damage</sc> ability.<sup>*</sup></li>
     <li>If the <a href="/F_nekro">Nekro</a> player owns <i>Metali Void Shielding</i>, their ground forces participating in space combat due to their flagship, <a href="https://twilight-imperium.fandom.com/wiki/The_Nekro_Virus#Flagship:~:text=The%20Alastor"><i>The Alastor</i></a>, may be damaged.<sup>6</sup></li>
     </ol>
 

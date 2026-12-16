@@ -178,6 +178,10 @@
         <ul>
         <li><b>Unverified</b>: No source found.</li>
         </ul></li>
+    <li>The <a href="/F_rebellion">Rebellion</a> player&rsquo;s flagship, the <a href="https://twilight-imperium.fandom.com/wiki/The_Crimson_Rebellion#Flagship:~:text=Quietus"><i>Quietus</i></a>, does not stop a ship from using <sc>Sustain Damage</sc> via <i>Metali Void Shielding</i>, even if the <i>Quietus</i> removed that ship&rsquo;s <sc>Sustain Damage</sc> ability.<sup>*</sup>
+        <ul>
+        <li><b>Unverified</b>: No official source; owner ruling on issue 13.</li>
+        </ul></li>
     <li>If the <a href="/F_nekro">Nekro</a> player owns <i>Metali Void Shielding</i>, their ground forces participating in space combat due to their flagship, <a href="https://twilight-imperium.fandom.com/wiki/The_Nekro_Virus#Flagship:~:text=The%20Alastor"><i>The Alastor</i></a>, may be damaged.<sup>6</sup>
         <ul>
         <li><b>Explicit</b>: <sup>6</sup> Community consensus: &ldquo;Say Nekro has Metali Void Shielding, and has infantry participating in space combat as though they were ships. Can they be damaged? &hellip; A: Yes&rdquo;</li>

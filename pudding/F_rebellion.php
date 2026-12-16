@@ -122,6 +122,10 @@
         <li><b>Unverified</b>: No source found.</li>
         </ul></li>
     </ol>
+    <li>The <i>Quietus</i> does not stop a ship from using <sc>Sustain Damage</sc> through the <i>Metali Void Shielding</i> relic. The relic does not grant the <sc>Sustain Damage</sc> ability; it lets a ship use that ability as if it had it. This includes a ship that lost its <sc>Sustain Damage</sc> ability to the <i>Quietus</i>.<sup>*</sup>
+        <ul>
+        <li><b>Unverified</b>: No official source; owner ruling on issue 13.</li>
+        </ul></li>
     </ol>
 
 <h2><a href="https://twilight-imperium.fandom.com/wiki/The_Crimson_Rebellion#Leaders:~:text=Ahk%20Ravin">Ahk Ravin</a> <sub>(Agent)</sub></h2>
