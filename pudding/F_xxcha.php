@@ -185,7 +185,7 @@
     <li>The Xxcha player&rsquo;s <i>Political Secret</i> promissory note will not prevent them from voting.<sup>2,14</sup>
         <ul>
         <li><b>Explicit</b>: <sup>2</sup> RulesPal, &ldquo;What does the Xxcha commander allow, and does it beat Political Secret or a rider?&rdquo;: &ldquo;Xxcha can vote despite a rider or Political Secret.&rdquo;</li>
-        <li><b>Implicit</b>: <sup>14</sup> Codex II, Xxcha alliance: &ldquo;Each planet you exhaust to cast votes provides 1 additional vote.&rdquo;</li>
+        <li><b>Implicit</b>: <sup>14</sup> Codex II, Xxcha Alliance: &ldquo;Game effects cannot prevent you from voting on an agenda.&rdquo; Political Secret is a game effect that would prevent the Xxcha player from voting.</li>
         </ul></li>
     <li>If the <a href="/F_nekro">Nekro</a> player has the Xxcha player&rsquo;s <i>Alliance</i> promissory note, the Nekro player may vote.<sup>2,14</sup>
         <ul>
