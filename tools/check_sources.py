@@ -87,7 +87,9 @@ def rulespal_answers(index_html):
     for qid in ids:
         time.sleep(1)
         text = normalize(fetch(f"https://www.rulespal.com/twilight-imperium-4/faq/{qid}"), "html")
-        m = re.search(r"\n← All [^\n]*questions\n(.*?)\nMore [^\n]*questions", text, re.S)
+        # The answer sits between the "← All ... questions" link and the related-questions
+        # list, headed "More about <topic>" (since Dec 2026) or "More ... questions" (before).
+        m = re.search(r"\n← All [^\n]*questions\n(.*?)\nMore (?:about [^\n]*|[^\n]*questions)\n", text, re.S)
         out.append(f"### {qid}\n{(m.group(1) if m else text).strip()}\n")
     return "\n".join(out)
 
