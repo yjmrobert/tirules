@@ -8,6 +8,7 @@
 // it is encrypted into a hidden comment in the issue (report_lib.php) and read by report_notify.php.
 $page_noindex = true;
 require __DIR__ . '/report_lib.php';
+require_once __DIR__ . '/ds_mode.php'; // reports sent from discordantstars.tirules2.com name that site
 
 const REPORT_KINDS = [
     'wrong'     => 'A rule or note is wrong',
@@ -159,8 +160,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if (!$errors) {
-        $page_url = str_starts_with($page, '/') ? 'https://tirules2.com' . $page : $page;
-        $label = $page === '' ? 'site' : (trim(preg_replace('#^(https?://[^/]+)?/#', '', $page), '/') ?: 'home');
+        $page_url = str_starts_with($page, '/') ? ds_url($is_ds, '') . $page : $page;
+        $label = ($is_ds ? 'discordantstars/' : '') . ($page === '' ? 'site' : (trim(preg_replace('#^(https?://[^/]+)?/#', '', $page), '/') ?: 'home'));
         $summary = preg_replace('/\s+/u', ' ', $details);
         $title = '[' . $label . '] ' . REPORT_KINDS[$kind] . ': '
             . (mb_strlen($summary) > 60 ? mb_substr($summary, 0, 57) . '…' : $summary);

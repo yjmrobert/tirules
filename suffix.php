@@ -4,7 +4,7 @@
 // Link each page to its note proofs (/R_combat/pudding), and each proof page back.
 $footer_path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?? '/';
 // The lite site has no citations, so no Proof link and no sources.
-if (empty($is_lite) && preg_match('#^/([RFC]_[A-Za-z0-9_]+)$#', $footer_path, $m) && is_file(__DIR__ . '/pudding/' . $m[1] . '.php')) {
+if (empty($is_lite) && empty($is_ds) && preg_match('#^/([RFC]_[A-Za-z0-9_]+)$#', $footer_path, $m) && is_file(__DIR__ . '/pudding/' . $m[1] . '.php')) {
     echo "<p><a href=\"/{$m[1]}/pudding\">Proof</a>: the source text behind each note on this page.</p>\n";
 } elseif (preg_match('#^/([RFC]_[A-Za-z0-9_]+)/pudding$#', $footer_path, $m)) {
     echo "<p><a href=\"/{$m[1]}\">Back to the page</a></p>\n";
@@ -14,6 +14,10 @@ if (empty($is_lite) && $footer_path !== '/report') {
     echo "<p><a href=\"/report?page=" . htmlspecialchars(rawurlencode($footer_path)) . "\">Report a problem with this page</a></p>\n";
 }
 ?>
+<?php if (!empty($is_ds)) { ?>
+<p><a href="https://tirules2.com/">Official rules: tirules2.com</a></p>
+<p><i>Discordant Stars</i> is unofficial fan content, not affiliated with Fantasy Flight Games.</p>
+<?php } ?>
 <p><i>Twilight Imperium</i> &copy; Fantasy Flight Games. Not Affiliated.</p>
 <p><a href="https://github.com/dangothemango/tirules">Github</a></p>
 <p>This site costs $50+ a month to host. If you find it useful, consider <a href="https://buymeacoffee.com/dangorman">buying me a coffee</a>.</p>
@@ -33,6 +37,9 @@ if (empty($is_lite)) {
             }
         }
     }
+    if (!empty($is_ds) && $cited === null) {
+        $cited = ['*' => true]; // the Discordant Stars home page cites none of the main site's sources
+    }
     $lines = [];
     foreach ($sources as $n => $link) {
         if ($cited === null || isset($cited[(string) $n])) {
@@ -42,7 +49,10 @@ if (empty($is_lite)) {
     if ($lines) {
         echo '<p class="sources">Sources:<br/>' . "\n" . implode("<br/>\n", $lines) . "</p>\n";
     }
-    if ($cited === null || isset($cited['*'])) {
+    if (!empty($is_ds) && ($cited === null || isset($cited['*']))) {
+        // Discordant Stars notes are community clarifications that were not checked against a ruling
+        echo '<p class="sources"><sup>*</sup>&nbsp;Community clarifications of the fan-made Discordant Stars factions, gathered from Reddit. Not official, and not checked against a designer ruling.</p>' . "\n";
+    } elseif ($cited === null || isset($cited['*'])) {
         echo '<p class="sources"><sup>*</sup>&nbsp;I could not find a source for these rulings but kept them in as they fit with my understanding of the game.</p>' . "\n";
     }
 }

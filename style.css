@@ -517,3 +517,11 @@ li.ixth:before
     font-size: 80%;
     opacity: 0.8;
 }
+/* Discordant Stars site (discordantstars.tirules2.com): the "unofficial" notice under every header */
+p.ds-notice
+{
+    border: 2px solid var(--removed);
+    border-radius: 0.3em;
+    padding: 0.5em 0.8em;
+    margin: 1ex 0 2ex;
+}

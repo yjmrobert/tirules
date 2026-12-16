@@ -113,7 +113,9 @@ $terms = search_terms($q);
 $results = [];
 $total = 0;
 if ($terms) {
-    $files = array_merge(glob(__DIR__ . '/R_*.php'), glob(__DIR__ . '/F_*.php'), glob(__DIR__ . '/C_*.php'));
+    // The Discordant Stars site searches only its own pages, and the main site never shows them
+    $files = $is_ds ? glob(__DIR__ . '/discordantstars/F_*.php')
+        : array_merge(glob(__DIR__ . '/R_*.php'), glob(__DIR__ . '/F_*.php'), glob(__DIR__ . '/C_*.php'));
     foreach ($files as $order => $file) {
         $page = search_page($file);
         $title_match = true;

@@ -70,6 +70,25 @@ if [ -n "$orphan_puddings" ]; then
     status=1
 fi
 
+# Discordant Stars pages (discordantstars/, served at the root of discordantstars.tirules2.com):
+# each is listed on its home page, and their links to other Discordant Stars pages exist.
+ls discordantstars/F_*.php | sed 's#^discordantstars/##; s/\.php$//' | sort > /tmp/tirules_ds_files.txt
+grep -oE 'href="/F_[A-Za-z_]+"' discordantstars/index.php | sed -E 's/href="\///; s/"$//' | sort -u > /tmp/tirules_ds_index.txt
+ds_unlisted=$(comm -23 /tmp/tirules_ds_files.txt /tmp/tirules_ds_index.txt)
+if [ -n "$ds_unlisted" ]; then
+    echo "Discordant Stars pages missing from discordantstars/index.php:"
+    echo "$ds_unlisted"
+    status=1
+fi
+ds_broken=$(grep -oE 'href="/[^"#]*' discordantstars/*.php | sed 's/href="//' | grep -vE ':/(search)?$' \
+    | while IFS=: read -r file target; do grep -qxF "${target#/}" /tmp/tirules_ds_files.txt || echo "$file:$target"; done)
+if [ -n "$ds_broken" ]; then
+    echo "Discordant Stars links to pages that don't exist (file:target):"
+    echo "$ds_broken"
+    status=1
+fi
+rm -f /tmp/tirules_ds_files.txt /tmp/tirules_ds_index.txt
+
 rm -f /tmp/tirules_files.txt /tmp/tirules_index_links.txt /tmp/tirules_sitemap_links.txt
 
 if [ "$status" -eq 0 ]; then
