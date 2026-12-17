@@ -46,7 +46,7 @@ N No source found.
 @21
 N No source found.
 @22
-N No official source; owner ruling on issue 13.
+I9 Designer Q&A, "Unit Abilities imply Units?": "Should these things be treated as if they were units … and thus combo with things like Argent commander, and be shut down by things like Crimson flagship? A: Yes I'd say let them combo and be shut down." Metali Void Shielding lets a ship use SUSTAIN DAMAGE as a game effect, so the Quietus shuts it down like any other unit ability.
 @23
 I6 Community consensus, Crimson agent swapping out of a gravity rift: "Swapping is not movement, so no roll is required." only the gravity-rift half is supported; Saar Spacedock claim is not in this source.
 E9 Designer Q&A: "Crimson Agent": "Does not have to abide by anything movement related. Does not work on saar docks."

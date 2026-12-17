@@ -122,9 +122,9 @@
         <li><b>Unverified</b>: No source found.</li>
         </ul></li>
     </ol>
-    <li>The <i>Quietus</i> does not stop a ship from using <sc>Sustain Damage</sc> through the <i>Metali Void Shielding</i> relic. The relic does not grant the <sc>Sustain Damage</sc> ability; it lets a ship use that ability as if it had it. This includes a ship that lost its <sc>Sustain Damage</sc> ability to the <i>Quietus</i>.<sup>*</sup>
+    <li>Other players&rsquo; ships in systems with active breaches cannot use <sc>Sustain Damage</sc> via the <i>Metali Void Shielding</i> relic while the <i>Quietus</i> is in a system with an active breach.<sup>9</sup>
         <ul>
-        <li><b>Unverified</b>: No official source; owner ruling on issue 13.</li>
+        <li><b>Implicit</b>: <sup>9</sup> Designer Q&amp;A, &ldquo;Unit Abilities imply Units?&rdquo;: &ldquo;Should these things be treated as if they were units &hellip; and thus combo with things like Argent commander, and be shut down by things like Crimson flagship? A: Yes I&rsquo;d say let them combo and be shut down.&rdquo; Metali Void Shielding lets a ship use SUSTAIN DAMAGE as a game effect, so the Quietus shuts it down like any other unit ability.</li>
         </ul></li>
     </ol>
 
