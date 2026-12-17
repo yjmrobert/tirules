@@ -338,13 +338,28 @@ body
     width: 1em;
     height: 1em;
 }
-/* Home page button that switches to the lite site (lite.tirules2.com) and back */
-form.lite-switch button
+/* Home page buttons that switch between the main, lite, and homebrew sites */
+.lite-switch
 {
+    margin: 1ex 0;
+}
+form.lite-switch button, a.site-switch-btn
+{
+    display: inline-block;
     margin-right: 0.5em;
     padding: 0.2em 1em;
     font: inherit;
+    line-height: normal;
+    color: var(--fg);
+    background-color: var(--bg);
+    border: 1px solid var(--fg);
+    border-radius: 0.2em;
+    text-decoration: none;
     cursor: pointer;
+}
+form.lite-switch button:hover, a.site-switch-btn:hover
+{
+    text-decoration: underline;
 }
 /* Report form (/report) */
 form.report label

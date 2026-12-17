@@ -15,7 +15,11 @@ if (empty($is_lite) && $footer_path !== '/report') {
 }
 ?>
 <?php if (!empty($is_homebrew)) { ?>
+<?php if ($homebrew_base === 'localhost') { ?>
+<p><a href="http://localhost<?php echo htmlspecialchars($homebrew_port); ?>/">Official rules: tirules2.com</a></p>
+<?php } else { ?>
 <p><a href="https://tirules2.com/">Official rules: tirules2.com</a></p>
+<?php } ?>
 <p>Homebrew content is unofficial fan material, not affiliated with Fantasy Flight Games.</p>
 <?php } ?>
 <p><i>Twilight Imperium</i> &copy; Fantasy Flight Games. Not Affiliated.</p>

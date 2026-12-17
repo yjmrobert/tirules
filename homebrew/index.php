@@ -4,6 +4,7 @@
 <p class="search-link"><a href="/search">Search these notes</a></p>
 <p><i>Discordant Stars</i> is a fan-made expansion adding new factions to the fourth edition of <i>Twilight Imperium</i>. Factions with no clarifications yet have no page.</p>
 <p>None of these rulings have been verified by the site owner, and they have no cited sources (every note is marked <sup>*</sup>). Treat them as unverified, sourceless community notes.</p>
+<p class="lite-switch"><a class="site-switch-btn" href="<?php echo htmlspecialchars(homebrew_url(false, '/')); ?>">Main site</a> Official rules, notes and rulings for <i>Twilight Imperium</i>.</p>
 <h2 class="section">Discordant Stars</h2>
     <ol class="lrr">
     <li><a href="/F_ilyxum">The Augurs of Ilyxum</a></li>
