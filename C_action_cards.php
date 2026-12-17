@@ -437,8 +437,10 @@
 
 <h2><a href="https://twilight-imperium.fandom.com/wiki/Action_Cards#Thunder's_Edge:~:text=Overrule">Overrule</a></h2>
     <ol class="note">
-    <li><i>Overrule</i> resolves only the primary ability of the chosen strategy card. That strategy card is not exhausted, other players cannot resolve its secondary ability, and the player who has it must still perform its strategic action.<sup>2</sup></li>
-    <li>A player may choose their own readied strategy card with <i>Overrule</i>.<sup>2</sup></li>
+    <li><i>Overrule</i> resolves only the primary ability of the chosen strategy card. That strategy card is not exhausted, and the player who has it must still perform its strategic action before they pass.<sup>*</sup></li>
+    <li>Other players cannot resolve the secondary ability of the chosen strategy card.<sup>*</sup></li>
+    <ol><li>If <i>Overrule</i> is used on the <i>Trade</i> strategy card, other players cannot replenish their commodities.<sup>1</sup></li></ol>
+    <li>A player may choose their own readied strategy card with <i>Overrule</i>.<sup>*</sup></li>
     </ol>
 
 <h2><a href="https://twilight-imperium.fandom.com/wiki/Action_Cards#Twilight_Imperium_Fourth_Edition:~:text=Parley">Parley</a></h2>

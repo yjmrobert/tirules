@@ -1007,13 +1007,22 @@
 
 <h2><a href="https://twilight-imperium.fandom.com/wiki/Action_Cards#Thunder's_Edge:~:text=Overrule">Overrule</a></h2>
     <ol class="note">
-    <li><i>Overrule</i> resolves only the primary ability of the chosen strategy card. That strategy card is not exhausted, other players cannot resolve its secondary ability, and the player who has it must still perform its strategic action.<sup>2</sup>
+    <li><i>Overrule</i> resolves only the primary ability of the chosen strategy card. That strategy card is not exhausted, and the player who has it must still perform its strategic action before they pass.<sup>*</sup>
         <ul>
-        <li><b>Explicit</b>: <sup>2</sup> RulesPal, &ldquo;Does Overrule exhaust the strategy card or let others follow?&rdquo; (graded Best reading, unconfirmed; one experienced player&rsquo;s reading, no official ruling): &ldquo;No &mdash; it resolves only the primary; the card isn&rsquo;t exhausted, no one does the secondary, and its owner still has to take that strategic action. You can target your own ready card.&rdquo;</li>
+        <li><b>Unverified</b>: No numbered source. RulesPal, &ldquo;Does Overrule exhaust the strategy card or let others follow?&rdquo; (graded Best reading, unconfirmed; not used): &ldquo;No &mdash; it resolves only the primary; the card isn&rsquo;t exhausted, no one does the secondary, and its owner still has to take that strategic action. You can target your own ready card.&rdquo;</li>
         </ul></li>
-    <li>A player may choose their own readied strategy card with <i>Overrule</i>.<sup>2</sup>
+    <li>Other players cannot resolve the secondary ability of the chosen strategy card.<sup>*</sup>
         <ul>
-        <li><b>Explicit</b>: <sup>2</sup> RulesPal, &ldquo;Does Overrule exhaust the strategy card or let others follow?&rdquo; (graded Best reading, unconfirmed; one experienced player&rsquo;s reading, no official ruling): &ldquo;No &mdash; it resolves only the primary; the card isn&rsquo;t exhausted, no one does the secondary, and its owner still has to take that strategic action. You can target your own ready card.&rdquo;</li>
+        <li><b>Unverified</b>: No numbered source. RulesPal, &ldquo;Does Overrule exhaust the strategy card or let others follow?&rdquo; (graded Best reading, unconfirmed; not used): &ldquo;No &mdash; it resolves only the primary; the card isn&rsquo;t exhausted, no one does the secondary, and its owner still has to take that strategic action. You can target your own ready card.&rdquo;</li>
+        </ul></li>
+    <ol><li>If <i>Overrule</i> is used on the <i>Trade</i> strategy card, other players cannot replenish their commodities.<sup>1</sup>
+        <ul>
+        <li><b>Implicit</b>: <sup>1</sup> LRR 82.1 (Strategic Action): &ldquo;After the active player resolves the primary ability on their strategy card, each other player, beginning with the player to the left of the active player and proceeding clockwise, may resolve that strategy card&rsquo;s secondary ability.&rdquo; Overrule resolves only the primary ability as a component action; no secondary-ability step occurs.</li>
+        <li><b>Implicit</b>: <sup>1</sup> LRR 92.3a (Trade): &ldquo;The chosen players must resolve the secondary ability of this card without spending a command token after the active player finishes resolving the primary ability.&rdquo; 92.3b: &ldquo;The chosen players can only use the secondary ability once, and they cannot use it by spending command tokens.&rdquo; Chosen players do not replenish during the primary ability; Step 3 only modifies how they resolve the secondary ability afterward, which never happens during Overrule.</li>
+        </ul></li></ol>
+    <li>A player may choose their own readied strategy card with <i>Overrule</i>.<sup>*</sup>
+        <ul>
+        <li><b>Unverified</b>: No numbered source. RulesPal, &ldquo;Does Overrule exhaust the strategy card or let others follow?&rdquo; (graded Best reading, unconfirmed; not used): &ldquo;No &mdash; it resolves only the primary; the card isn&rsquo;t exhausted, no one does the secondary, and its owner still has to take that strategic action. You can target your own ready card.&rdquo;</li>
         </ul></li>
     </ol>
 
