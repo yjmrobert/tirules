@@ -544,14 +544,6 @@
         <ul>
         <li><b>Unverified</b>: No source found. Matches the Navarch Feng note on F_nomad (&ldquo;The flagship still has a cost of 8.&rdquo;), also unsourced.</li>
         </ul></li>
-    <li>Effects that reduce the combined cost of the produced units, such as the <a href="/F_creuss">Creuss</a> player&rsquo;s breakthrough, <i>Particle Synthesis</i>, do apply.<sup>*</sup>
-        <ul>
-        <li><b>Unverified</b>: No source found. Particle Synthesis reduces &ldquo;the combined cost of units you produce in systems that contain wormholes&rdquo;; Integrated Economy limits the &ldquo;combined cost&rdquo; to the planet&rsquo;s resource value. Owner ruling (GitHub issue 11).</li>
-        </ul></li>
-    <ol><li>If the Creuss player gains control of Mallice while the wormhole nexus is active, they may produce units with a combined cost of up to 3, as the system contains 3 wormholes.<sup>*</sup>
-        <ul>
-        <li><b>Unverified</b>: No source found. Mallice has 0 resources; the active wormhole nexus contains an alpha, beta and gamma wormhole (LRR, Wormhole Nexus). Owner ruling (GitHub issue 11).</li>
-        </ul></li></ol>
     </ol>
 </article>
 <?php include __DIR__ . "/../suffix.php"?>

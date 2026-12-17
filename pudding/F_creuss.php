@@ -339,10 +339,6 @@
         <ul>
         <li><b>Unverified</b>: No source found. Twilight Imperium Wiki FAQ (not a numbered source), Ghosts of Creuss: &ldquo;When you produce in a system with an effect or with a unit in space, it can go in space or on any planet you control in that system.&rdquo;</li>
         </ul></li>
-    <li>The discount does not depend on the wormholes&rsquo; <sc>Production</sc> ability, so it also applies to units produced with the <i>Integrated Economy</i> technology.<sup>*</sup>
-        <ul>
-        <li><b>Unverified</b>: No source found. The discount is a separate sentence of Particle Synthesis, not part of the wormholes&rsquo; PRODUCTION. Owner ruling (GitHub issue 11).</li>
-        </ul></li>
     </ol>
 </article>
 <?php include __DIR__ . "/../suffix.php"?>

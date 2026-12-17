@@ -351,6 +351,9 @@
 
 ###  Wormhole Generator (Technology)
 
+### Particle Synthesis (Breakthrough)
+- Does the cost reduction from _Particle Synthesis_ apply to units produced with _Integrated Economy_, and if so, does it allow producing units whose printed combined cost exceeds the planet's resource value (for example, up to 3 cost of units on 0-resource Mallice when the wormhole nexus is active)?
+
 ## The Deepwrought Scholarate
 
 ### Research Team (Ability)

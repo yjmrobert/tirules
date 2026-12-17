@@ -121,7 +121,6 @@
     <li>If the Creuss player moves the <a href="https://twilight-imperium.fandom.com/wiki/The_Ghosts_of_Creuss#Flagship:~:text=Hil%20Colish"><i>Hil Colish</i></a> into a system, the Creuss player may use the <sc>Production</sc> ability of the associated delta wormhole during the production step of the same tactical action.<sup>*</sup></li>
     <li><i>Sarween Tools</i> applies when producing with a wormhole, as each wormhole has <sc>Production</sc> &ldquo;as if it were a unit you control&rdquo;.<sup>*</sup></li>
     <li>Ground forces produced this way may be placed in the space area or on any planet the Creuss player controls in that system.<sup>*</sup></li>
-    <li>The discount does not depend on the wormholes&rsquo; <sc>Production</sc> ability, so it also applies to units produced with the <i>Integrated Economy</i> technology.<sup>*</sup></li>
     </ol>
 </article>
 <?php include "suffix.php"?>
