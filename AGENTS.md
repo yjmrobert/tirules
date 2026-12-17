@@ -77,6 +77,16 @@ the repo owner explicitly asks in the current task.
   page; without JavaScript, and on the lite site, the form submits normally. Results link to the
   page with a `#:~:text=` fragment. Linked from the home page; `noindex`, not in the sitemap.
 - Local dev: `php -S localhost:8000 router.php`.
+- `homebrew/` holds the unofficial notes on fan-made homebrew factions (currently Discordant Stars), served
+  at the root of `homebrew.tirules2.com` (`/F_nokar`) so they are never mixed up with the official rules.
+  `homebrew_mode.php` sets `$is_homebrew` from the host; `rewrite.conf` (production) and `router.php` (local:
+  `homebrew.localhost:8000`) map the subdomain's `/` and `/F_*` to that folder and send `/R_*`, `/C_*`,
+  `/F_*/pudding` and `/sources/*` to the main site. Each page sets `$homebrew_page = __FILE__` before
+  including `../prefix.php`; on the main host it redirects to the subdomain. `prefix.php` adds the
+  "Unofficial" notice and the subdomain's canonical, `search.php` searches only these pages there, and their
+  notes are all `<sup>*</sup>` (community clarifications, no proof pages). They are not in the main
+  `index.php` nav or `sitemap.xml`; `homebrew/index.php` lists them, and `./tools/check_links.sh` checks it.
+  The subdomain needs a DNS record pointing at the CloudFront distribution.
 
 ## Delivery and caching
 

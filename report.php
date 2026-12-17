@@ -8,6 +8,7 @@
 // it is encrypted into a hidden comment in the issue (report_lib.php) and read by report_notify.php.
 $page_noindex = true;
 require __DIR__ . '/report_lib.php';
+require_once __DIR__ . '/homebrew_mode.php'; // reports sent from homebrew.tirules2.com name that site
 
 const REPORT_KINDS = [
     'wrong'     => 'A rule or note is wrong',
@@ -159,8 +160,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if (!$errors) {
-        $page_url = str_starts_with($page, '/') ? 'https://tirules2.com' . $page : $page;
-        $label = $page === '' ? 'site' : (trim(preg_replace('#^(https?://[^/]+)?/#', '', $page), '/') ?: 'home');
+        $page_url = str_starts_with($page, '/') ? homebrew_url($is_homebrew, '') . $page : $page;
+        $label = ($is_homebrew ? 'homebrew/' : '') . ($page === '' ? 'site' : (trim(preg_replace('#^(https?://[^/]+)?/#', '', $page), '/') ?: 'home'));
         $summary = preg_replace('/\s+/u', ' ', $details);
         $title = '[' . $label . '] ' . REPORT_KINDS[$kind] . ': '
             . (mb_strlen($summary) > 60 ? mb_substr($summary, 0, 57) . '…' : $summary);
@@ -168,7 +169,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             . '**Kind:** ' . REPORT_KINDS[$kind] . "\n\n"
             . "**Details**\n\n" . $details . "\n\n"
             . ($source !== '' ? "**Source**\n\n" . $source . "\n\n" : '')
-            . '_Sent with the report form on tirules2.com._';
+            . '_Sent with the report form on ' . ($is_homebrew ? 'homebrew.tirules2.com' : 'tirules2.com') . '._';
         $title = report_defuse($title);
         $body = report_defuse($body);
 

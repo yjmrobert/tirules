@@ -70,6 +70,33 @@ if [ -n "$orphan_puddings" ]; then
     status=1
 fi
 
+# Homebrew pages (homebrew/, served at the root of homebrew.tirules2.com):
+# each is listed on its home page, links to other homebrew pages exist, and links back to
+# the main site point to existing pages.
+ls homebrew/F_*.php | sed 's#^homebrew/##; s/\.php$//' | sort > /tmp/tirules_hb_files.txt
+grep -oE 'href="/F_[A-Za-z0-9_]+"' homebrew/index.php | sed -E 's/href="\///; s/"$//' | sort -u > /tmp/tirules_hb_index.txt
+hb_unlisted=$(comm -23 /tmp/tirules_hb_files.txt /tmp/tirules_hb_index.txt)
+if [ -n "$hb_unlisted" ]; then
+    echo "Homebrew pages missing from homebrew/index.php:"
+    echo "$hb_unlisted"
+    status=1
+fi
+hb_broken=$(grep -oE 'href="/[^"#]*' homebrew/*.php | sed 's/href="//' | grep -vE ':/(search)?$' \
+    | while IFS=: read -r file target; do grep -qxF "${target#/}" /tmp/tirules_hb_files.txt || echo "$file:$target"; done)
+if [ -n "$hb_broken" ]; then
+    echo "Homebrew links to pages that don't exist (file:target):"
+    echo "$hb_broken"
+    status=1
+fi
+hb_main_broken=$(grep -oE 'href="https://tirules2\.com/[^"#]*' homebrew/*.php | sed 's/href="https:\/\/tirules2\.com\///' \
+    | while IFS=: read -r file target; do [ -z "$target" ] || [ -f "${target}.php" ] || echo "$file:$target"; done)
+if [ -n "$hb_main_broken" ]; then
+    echo "Homebrew links to main-site pages that don't exist (file:target):"
+    echo "$hb_main_broken"
+    status=1
+fi
+rm -f /tmp/tirules_hb_files.txt /tmp/tirules_hb_index.txt
+
 rm -f /tmp/tirules_files.txt /tmp/tirules_index_links.txt /tmp/tirules_sitemap_links.txt
 
 if [ "$status" -eq 0 ]; then

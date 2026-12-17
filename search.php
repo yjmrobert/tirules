@@ -113,7 +113,9 @@ $terms = search_terms($q);
 $results = [];
 $total = 0;
 if ($terms) {
-    $files = array_merge(glob(__DIR__ . '/R_*.php'), glob(__DIR__ . '/F_*.php'), glob(__DIR__ . '/C_*.php'));
+    // The Homebrew site searches only its own pages, and the main site never shows them
+    $files = $is_homebrew ? glob(__DIR__ . '/homebrew/F_*.php')
+        : array_merge(glob(__DIR__ . '/R_*.php'), glob(__DIR__ . '/F_*.php'), glob(__DIR__ . '/C_*.php'));
     foreach ($files as $order => $file) {
         $page = search_page($file);
         $title_match = true;
@@ -153,7 +155,7 @@ if ($terms) {
 <header><h1>Search</h1></header>
 <article>
 <form class="search" method="get" action="/search" role="search">
-<label for="search-q">Search the rules, notes and card names</label>
+<label for="search-q"><?php echo $is_homebrew ? 'Search the homebrew notes' : 'Search the rules, notes and card names'; ?></label>
 <input type="search" id="search-q" name="q" value="<?php echo htmlspecialchars($q); ?>" maxlength="100"<?php if ($q === '') echo ' autofocus'; ?>/>
 <button type="submit">Search</button>
 </form>
@@ -161,7 +163,7 @@ if ($terms) {
 <?php if ($q === '') { ?>
 <p>Every word must appear in a rule or note for it to match. Put a phrase in &ldquo;double quotes&rdquo; to match it exactly.</p>
 <?php } elseif (!$results) { ?>
-<p>Nothing matches &ldquo;<?php echo htmlspecialchars($q); ?>&rdquo;. Try fewer or shorter words, or browse the <a href="/">rule topics</a>.</p>
+<p>Nothing matches &ldquo;<?php echo htmlspecialchars($q); ?>&rdquo;. Try fewer or shorter words, or browse the <a href="/"><?php echo $is_homebrew ? 'homebrew factions' : 'rule topics'; ?></a>.</p>
 <?php } else {
     echo '<p>' . $total . ' match' . ($total === 1 ? '' : 'es') . ' on ' . count($results) . ' page' . (count($results) === 1 ? '' : 's') . '.'
         . ($total > SEARCH_MAX_RESULTS ? ' Showing the first ' . SEARCH_MAX_RESULTS . '; add words to narrow the search.' : '') . "</p>\n";

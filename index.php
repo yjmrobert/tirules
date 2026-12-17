@@ -45,6 +45,7 @@
 <button type="submit" name="lite" value="1">Lite site</button> Just the rules and notes, without citations, sources, in-text links or red. Your browser remembers the choice.
 <?php } ?>
 </form>
+<p><a href="https://homebrew.tirules2.com/">Homebrew site</a>: unofficial community notes on fan-made expansions (<i>Discordant Stars</i>), kept apart from the official rules.</p>
 <p style="font-family:lazax;">&ldquo;For as often as I reference (tirules.com), it's probably better than official&rdquo; - Dane Beltrami, TI4 Lead Designer.</p>
 <h2 class="section">Rule Topics</h2>
 <style>
