@@ -2,7 +2,8 @@
 <header><h1>Homebrew</h1></header>
 <article class="home">
 <p class="search-link"><a href="/search">Search these notes</a></p>
-<p><i>Discordant Stars</i> is a fan-made expansion adding new factions to the fourth edition of <i>Twilight Imperium</i>. Notes here are community clarifications (marked <sup>*</sup>); factions with no clarifications yet have no page.</p>
+<p><i>Discordant Stars</i> is a fan-made expansion adding new factions to the fourth edition of <i>Twilight Imperium</i>. Factions with no clarifications yet have no page.</p>
+<p>None of these rulings have been verified by the site owner, and they have no cited sources (every note is marked <sup>*</sup>). Treat them as unverified, sourceless community notes.</p>
 <h2 class="section">Discordant Stars</h2>
     <ol class="lrr">
     <li><a href="/F_ilyxum">The Augurs of Ilyxum</a></li>
