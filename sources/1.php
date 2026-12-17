@@ -1828,6 +1828,11 @@
         <ul>
         <li><b>Explicit</b>: <sup>1</sup> LRR 10.1c: &ldquo;Game effects that reroll, modify, or otherwise affect combat rolls do not affect anti-fighter barrage rolls.&rdquo;</li>
         </ul></li>
+    <li>If <i>Overrule</i> is used on the <i>Trade</i> strategy card, other players cannot replenish their commodities.<sup>1</sup>
+        <ul>
+        <li><b>Implicit</b>: <sup>1</sup> LRR 82.1 (Strategic Action): &ldquo;After the active player resolves the primary ability on their strategy card, each other player, beginning with the player to the left of the active player and proceeding clockwise, may resolve that strategy card&rsquo;s secondary ability.&rdquo; Overrule resolves only the primary ability as a component action; no secondary-ability step occurs.</li>
+        <li><b>Implicit</b>: <sup>1</sup> LRR 92.3a (Trade): &ldquo;The chosen players must resolve the secondary ability of this card without spending a command token after the active player finishes resolving the primary ability.&rdquo; 92.3b: &ldquo;The chosen players can only use the secondary ability once, and they cannot use it by spending command tokens.&rdquo; Chosen players do not replenish during the primary ability; Step 3 only modifies how they resolve the secondary ability afterward, which never happens during Overrule.</li>
+        </ul></li>
     <li>The active player must announce which technology they are gaining before other players decide whether to play a <i>Sabotage</i>, or otherwise cancel the action card.<sup>2</sup>
         <ul>
         <li><b>Implicit</b>: <sup>1</sup> LRR FAQ: Sabotage &ldquo;can be played after card targets (such as units, planets, systems, cards, outcomes, or players) have been decided on.&rdquo; The technology is the card&rsquo;s target.</li>
