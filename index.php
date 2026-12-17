@@ -38,7 +38,6 @@
 <p>Rule topics marked TE come from <i>Thunder&rsquo;s Edge</i> and have no Living Rules Reference section yet.</p>
 <?php } ?>
 <p>For more on <i>Twilight Imperium</i>, please see its <a href="https://www.fantasyflightgames.com/en/products/twilight-imperium-fourth-edition/">page on the Fantasy Flight website.</a></p>
-<p>Unofficial notes on the fan-made <i>Discordant Stars</i> factions are kept apart from these rules, on the <a href="https://discordantstars.tirules2.com/">Discordant Stars site</a>.</p>
 <form class="lite-switch" method="post" action="/lite">
 <?php if ($is_lite) { ?>
 <button type="submit" name="lite" value="0">Full site</button> Show citations, sources, links and the red marking of removed components again.
@@ -46,6 +45,7 @@
 <button type="submit" name="lite" value="1">Lite site</button> Just the rules and notes, without citations, sources, in-text links or red. Your browser remembers the choice.
 <?php } ?>
 </form>
+<p><a href="https://homebrew.tirules2.com/">Homebrew site</a>: unofficial community notes on fan-made expansions (<i>Discordant Stars</i>), kept apart from the official rules.</p>
 <p style="font-family:lazax;">&ldquo;For as often as I reference (tirules.com), it's probably better than official&rdquo; - Dane Beltrami, TI4 Lead Designer.</p>
 <h2 class="section">Rule Topics</h2>
 <style>

@@ -4,25 +4,25 @@ $path = urldecode($path ?? '/');
 
 $docRoot = realpath(__DIR__);
 
-// discordantstars.localhost:8000 serves the Discordant Stars pages in discordantstars/ at its
-// root, as rewrite.conf does for discordantstars.tirules2.com. Everything else (style.css,
-// fonts, /search, /report) comes from the main folder.
-if (str_starts_with(strtolower($_SERVER['HTTP_HOST'] ?? ''), 'discordantstars.')) {
+// homebrew.localhost:8000 serves the homebrew pages in homebrew/ at its root, as rewrite.conf
+// does for homebrew.tirules2.com. Everything else (style.css, fonts, /search, /report) comes
+// from the main folder.
+if (str_starts_with(strtolower($_SERVER['HTTP_HOST'] ?? ''), 'homebrew.')) {
     if ($path === '/') {
-        require __DIR__ . '/discordantstars/index.php';
+        require __DIR__ . '/homebrew/index.php';
         return true;
     }
-    if (preg_match('#^/(F_[A-Za-z0-9_]+)$#', $path, $m) && is_file(__DIR__ . '/discordantstars/' . $m[1] . '.php')) {
-        require __DIR__ . '/discordantstars/' . $m[1] . '.php';
+    if (preg_match('#^/(F_[A-Za-z0-9_]+)$#', $path, $m) && is_file(__DIR__ . '/homebrew/' . $m[1] . '.php')) {
+        require __DIR__ . '/homebrew/' . $m[1] . '.php';
         return true;
     }
-    // The main site's rule and component pages (and proofs) live on the main site
-    if (preg_match('#^/[RC]_[A-Za-z0-9_]+(/pudding)?$#', $path)) {
+    // Official rule, component, proof and source pages live on the main site
+    if (preg_match('#^/(?:[RC]_[A-Za-z0-9_]+(?:/pudding)?|F_[A-Za-z0-9_]+/pudding|sources/[0-9]+)$#', $path)) {
         header('Location: http://localhost:' . $_SERVER['SERVER_PORT'] . $path, true, 301);
         return true;
     }
-    // Any other faction page is a missing Discordant Stars page
-    if (preg_match('#^/F_[A-Za-z0-9_]+(/pudding)?$#', $path)) {
+    // Any other faction page is a missing homebrew page
+    if (preg_match('#^/F_[A-Za-z0-9_]+$#', $path)) {
         require __DIR__ . '/404.php';
         return true;
     }
