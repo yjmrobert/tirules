@@ -584,7 +584,6 @@
 - Can the Rebellion player place multiple breaches in the active system (i.e. one breach for each Exile within range)?
 
 ### Quietus (Flagship)
-- How does the _Quietus_ interact with the _Metali Void Shielding_ relic, since the damaged unit does not need SUSTAIN DAMAGE?
 - Can units be DEPLOY'd to active breach systems when the _Quietus_ is in such a system, given that those units would be in a player's reinforcements and not in the breach system when they would resolve the DEPLOY ability?
 
 ### Ahk Ravin (Agent)

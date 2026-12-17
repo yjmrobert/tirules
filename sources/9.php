@@ -149,6 +149,10 @@
         <ul>
         <li><b>Explicit</b>: <sup>9</sup> Designer Q&amp;A, &ldquo;Using Wormholes&rdquo;: &ldquo;They can&rsquo;t move through them. Other things are fine.&rdquo;</li>
         </ul></li>
+    <li>Other players&rsquo; ships in systems with active breaches cannot use <sc>Sustain Damage</sc> via the <i>Metali Void Shielding</i> relic while the <i>Quietus</i> is in a system with an active breach.<sup>9</sup>
+        <ul>
+        <li><b>Implicit</b>: <sup>9</sup> Designer Q&amp;A, &ldquo;Unit Abilities imply Units?&rdquo;: &ldquo;Should these things be treated as if they were units &hellip; and thus combo with things like Argent commander, and be shut down by things like Crimson flagship? A: Yes I&rsquo;d say let them combo and be shut down.&rdquo; Metali Void Shielding lets a ship use SUSTAIN DAMAGE as a game effect, so the Quietus shuts it down like any other unit ability.</li>
+        </ul></li>
     <li>Ahk Ravin is a swap, not a move. This means units will not trigger gravity rift rolls and the ability cannot be used to swap with a <a href="/F_saar">Saar</a> player&rsquo;s space dock.<sup>6,9</sup>
         <ul>
         <li><b>Explicit</b>: <sup>9</sup> Designer Q&amp;A: &ldquo;Crimson Agent&rdquo;: &ldquo;Does not have to abide by anything movement related. Does not work on saar docks.&rdquo;</li>
@@ -251,6 +255,10 @@
 </ul>
 <h2><a href="/C_relics">Relics</a></h2>
 <ul>
+    <li>Other players&rsquo; ships in systems with active breaches cannot use <sc>Sustain Damage</sc> via <i>Metali Void Shielding</i> while the <a href="/F_rebellion">Rebellion</a> player&rsquo;s flagship, the <a href="https://twilight-imperium.fandom.com/wiki/The_Crimson_Rebellion#Flagship:~:text=Quietus"><i>Quietus</i></a>, is in a system with an active breach.<sup>9</sup>
+        <ul>
+        <li><b>Implicit</b>: <sup>9</sup> Designer Q&amp;A, &ldquo;Unit Abilities imply Units?&rdquo;: &ldquo;Should these things be treated as if they were units &hellip; and thus combo with things like Argent commander, and be shut down by things like Crimson flagship? A: Yes I&rsquo;d say let them combo and be shut down.&rdquo; Metali Void Shielding lets a ship use SUSTAIN DAMAGE as a game effect, so the Quietus shuts it down like any other unit ability.</li>
+        </ul></li>
     <li>The <a href="/F_saar">Saar</a> player is unaffected by the negative effect of <i>The Silver Flame</i>; if their home system is purged, they may still score public objectives due to their <a href="https://twilight-imperium.fandom.com/wiki/The_Clan_of_Saar#Faction_Abilities:~:text=Nomadic"><sc>Nomadic</sc></a> faction ability.<sup>6,9</sup>
         <ul>
         <li><b>Explicit</b>: <sup>9</sup> Designer Q&amp;A, &ldquo;Silver Flame&rdquo;: &ldquo;Re: saar &hellip; I think my ruling on this would be in the spirit of the mechanics and say that they are unaffected by the negative aspect of the card. [so they can score]&rdquo;</li>

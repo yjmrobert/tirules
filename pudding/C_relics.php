@@ -178,6 +178,10 @@
         <ul>
         <li><b>Unverified</b>: No source found.</li>
         </ul></li>
+    <li>Other players&rsquo; ships in systems with active breaches cannot use <sc>Sustain Damage</sc> via <i>Metali Void Shielding</i> while the <a href="/F_rebellion">Rebellion</a> player&rsquo;s flagship, the <a href="https://twilight-imperium.fandom.com/wiki/The_Crimson_Rebellion#Flagship:~:text=Quietus"><i>Quietus</i></a>, is in a system with an active breach.<sup>9</sup>
+        <ul>
+        <li><b>Implicit</b>: <sup>9</sup> Designer Q&amp;A, &ldquo;Unit Abilities imply Units?&rdquo;: &ldquo;Should these things be treated as if they were units &hellip; and thus combo with things like Argent commander, and be shut down by things like Crimson flagship? A: Yes I&rsquo;d say let them combo and be shut down.&rdquo; Metali Void Shielding lets a ship use SUSTAIN DAMAGE as a game effect, so the Quietus shuts it down like any other unit ability.</li>
+        </ul></li>
     <li>If the <a href="/F_nekro">Nekro</a> player owns <i>Metali Void Shielding</i>, their ground forces participating in space combat due to their flagship, <a href="https://twilight-imperium.fandom.com/wiki/The_Nekro_Virus#Flagship:~:text=The%20Alastor"><i>The Alastor</i></a>, may be damaged.<sup>6</sup>
         <ul>
         <li><b>Explicit</b>: <sup>6</sup> Community consensus: &ldquo;Say Nekro has Metali Void Shielding, and has infantry participating in space combat as though they were ships. Can they be damaged? &hellip; A: Yes&rdquo;</li>
